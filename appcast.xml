@@ -1,6 +1,15 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
-    <title>Lumen Voice for Mac</title>
+    <title>Lumen Om for Mac</title>
+    <item>
+      <title>Lumen Om 1.0 (114)</title>
+      <pubDate>Wed, 30 Dec 2026 07:23:14 GMT</pubDate>
+      <sparkle:version>114</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>Lumen Om 1.0 (114)</description>
+      <enclosure url="https://github.com/Yanas369/lumen-voice-updates/releases/download/om-114/LumenOm-114.zip" sparkle:edSignature="EYln1u+r53f16vU0RM0O1PDsLtrwif7GcgEEzL2iNc5TPSxhW6yzBkmgLgwmRas1Vx0As28u+afyvF4VPLJxDA==" length="26613148" type="application/octet-stream" />
+    </item>
   </channel>
 </rss>
