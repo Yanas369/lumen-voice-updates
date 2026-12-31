@@ -3,6 +3,15 @@
   <channel>
     <title>Lumen Om for Mac</title>
     <item>
+      <title>Lumen Om 1.0 (118)</title>
+      <pubDate>Thu, 31 Dec 2026 08:47:11 GMT</pubDate>
+      <sparkle:version>118</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>Lumen Om 1.0 (118)</description>
+      <enclosure url="https://github.com/Yanas369/lumen-voice-updates/releases/download/om-118/LumenOm-118.zip" sparkle:edSignature="B6JefzyNbLALKS0ASPPrHvMo52oaqC/eXMefS2OlYRn1/z4pvF/QixSBSLuv0q56e/evNIYL3G7+AaHNcQO0AQ==" length="26696446" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Lumen Om 1.0 (117)</title>
       <pubDate>Wed, 30 Dec 2026 16:56:03 GMT</pubDate>
       <sparkle:version>117</sparkle:version>
